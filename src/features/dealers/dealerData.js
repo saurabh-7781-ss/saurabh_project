@@ -1,0 +1,18 @@
+export const dealers = [
+  { id: 1, name: "Auto World", location: "Delhi", contact: "9876543210", status: "Active" },
+  { id: 2, name: "Speed Motors", location: "Mumbai", contact: "9123456789", status: "Active" },
+  { id: 3, name: "Royal Cars", location: "Noida", contact: "9812345678", status: "Active" },
+  { id: 4, name: "Highway Autos", location: "Jaipur", contact: "9898765432", status: "Inactive" },
+  { id: 5, name: "Prime Wheels", location: "Pune", contact: "9765432189", status: "Active" },
+  { id: 6, name: "Urban Motors", location: "Bengaluru", contact: "9988776655", status: "Pending" },
+  { id: 7, name: "City Drive", location: "Chennai", contact: "9654321876", status: "Active" },
+  { id: 8, name: "Metro Cars", location: "Hyderabad", contact: "9345678123", status: "Inactive" },
+  { id: 9, name: "Capital Wheels", location: "Gurgaon", contact: "9823456712", status: "Active" },
+  { id: 10, name: "RoadKing Motors", location: "Indore", contact: "9712345689", status: "Pending" },
+  { id: 11, name: "Elite Autos", location: "Chandigarh", contact: "9876123450", status: "Active" },
+  { id: 12, name: "Galaxy Cars", location: "Ahmedabad", contact: "9098765432", status: "Active" },
+  { id: 13, name: "Velocity Motors", location: "Surat", contact: "9312345678", status: "Inactive" },
+  { id: 14, name: "Summit Autos", location: "Bhopal", contact: "9753124680", status: "Active" },
+  { id: 15, name: "NextGen Cars", location: "Lucknow", contact: "9887654321", status: "Pending" },
+  { id: 16, name: "Sunrise Motors", location: "Kolkata", contact: "9034567891", status: "Active" },
+];
